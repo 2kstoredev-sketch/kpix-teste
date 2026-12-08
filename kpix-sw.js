@@ -1,5 +1,6 @@
 const cacheName = 'kpix-iphone-local-1.61.0';
-const paths = ['/', '/kpix.webmanifest', '/kpix-192.png', '/kpix-512.png'];
+const scopePath = new URL(self.registration.scope).pathname;
+const paths = [scopePath, scopePath + 'kpix.webmanifest', scopePath + 'kpix-192.png', scopePath + 'kpix-512.png'];
 
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(cacheName);
@@ -23,7 +24,7 @@ self.addEventListener('fetch', event => {
   const {request} = event;
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
-  const path = request.mode === 'navigate' && ['/', '/index.html'].includes(url.pathname) ? '/' : url.pathname;
+  const path = request.mode === 'navigate' && [scopePath, scopePath + 'index.html'].includes(url.pathname) ? scopePath : url.pathname;
   if (!paths.includes(path)) return;
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);

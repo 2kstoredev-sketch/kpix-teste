@@ -1,7 +1,7 @@
 {
-  "id": "/",
-  "start_url": "/",
-  "scope": "/",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
   "name": "KPix Financeiro Local",
   "short_name": "KPix Local",
   "display": "standalone",
@@ -10,13 +10,13 @@
   "theme_color": "#241843",
   "icons": [
     {
-      "src": "/kpix-192.png",
+      "src": "kpix-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/kpix-512.png",
+      "src": "kpix-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"

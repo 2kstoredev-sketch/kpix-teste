@@ -3,8 +3,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>KPix Financeiro Local · 1.61.0</title>
-<link rel="manifest" href="/kpix.webmanifest">
-<link rel="apple-touch-icon" href="/kpix-192.png">
+<link rel="manifest" href="./kpix.webmanifest">
+<link rel="apple-touch-icon" href="./kpix-192.png">
 <meta name="theme-color" content="#241843">
 <meta name="apple-mobile-web-app-title" content="KPix Local">
 <meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://viacep.com.br https://brasilapi.com.br https://publica.cnpj.ws https://world.openfoodfacts.org https://accounts.google.com https://gmail.googleapis.com https://openidconnect.googleapis.com; form-action 'none'; img-src 'self' data: blob: https://images.openfoodfacts.org https://static.openfoodfacts.org; object-src 'none'; base-uri 'none'">
@@ -12286,7 +12286,7 @@ async function prepareLocalOffline() {
    updated=true;
    status.textContent='Atualização pronta. Feche e abra o KPix para usar a nova versão.';
   });
-  const registration=await navigator.serviceWorker.register('/kpix-sw.js');
+  const registration=await navigator.serviceWorker.register('./kpix-sw.js');
   if(navigator.onLine) void registration.update().catch(()=>{});
   const timeout=setTimeout(()=>{
    status.textContent='O acesso offline ainda está pendente. Reabra o KPix conectado antes de testar no modo avião.';
