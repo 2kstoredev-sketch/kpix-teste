@@ -1,4 +1,4 @@
-const cacheName = 'kpix-iphone-local-1.62.0';
+const cacheName = 'kpix-iphone-local-1.62.1';
 const scopePath = new URL(self.registration.scope).pathname;
 const paths = [scopePath, scopePath + 'kpix.webmanifest', scopePath + 'kpix-192.png', scopePath + 'kpix-512.png'];
 
