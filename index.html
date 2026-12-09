@@ -2,14 +2,14 @@
 <html lang="pt-BR">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>KPix Financeiro Local · 1.63.1</title>
+<title>KPix Financeiro Local · 1.64.0</title>
 <link rel="manifest" href="./kpix.webmanifest">
 <link rel="apple-touch-icon" href="./kpix-192.png">
 <meta name="theme-color" content="#241843">
 <meta name="apple-mobile-web-app-title" content="KPix Local">
-<meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://viacep.com.br https://brasilapi.com.br https://publica.cnpj.ws https://world.openfoodfacts.org https://accounts.google.com https://gmail.googleapis.com https://openidconnect.googleapis.com; form-action 'none'; img-src 'self' data: blob: https://images.openfoodfacts.org https://static.openfoodfacts.org; object-src 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'self' https://viacep.com.br https://brasilapi.com.br https://publica.cnpj.ws https://world.openfoodfacts.org https://accounts.google.com https://gmail.googleapis.com https://openidconnect.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; form-action 'none'; img-src 'self' data: blob: https://images.openfoodfacts.org https://static.openfoodfacts.org; object-src 'none'; base-uri 'none'">
 <link rel="icon" href="data:image/png;base64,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"><link rel="apple-touch-icon" href="./kpix-192.png"><meta name="theme-color" content="#241843">
-<meta name="description" content="KPix Financeiro v1.63.1 — edição Interna, para uso interno da K’Infor. Cobranças, caixa, vendas, estoque e atendimentos técnicos.">
+<meta name="description" content="KPix Financeiro v1.64.0 — edição Interna, para uso interno da K’Infor. Cobranças, caixa, vendas, estoque e atendimentos técnicos.">
 <script>try{var kpixTemaSalvo=localStorage.getItem('kpix-tema');if(['espacial','premium','basico','galaxias'].includes(kpixTemaSalvo))document.documentElement.dataset.kpixTema=kpixTemaSalvo;}catch(e){}</script>
 <style id="kpixMelhoriasCss">
 .kpix-aviso{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 12px;padding:12px 16px;border-radius:14px;border:1px solid #f59e0b55;border-left:5px solid #f59e0b;background:#fffbeb;color:#191534}
@@ -775,6 +775,35 @@ hr {border:0;border-top:1px solid var(--line);margin:22px 0}
 </div>
 <h2>Backup</h2><p class="muted">O app tenta manter neste navegador uma cópia anterior ao primeiro lançamento do dia ou à última restauração.</p><p class="muted">Cadastros e baixas ficam neste navegador. Baixe um backup antes de limpar os dados do navegador ou trocar de dispositivo. O backup inclui clientes, orçamentos, vendas, recebimentos e configuração Pix.</p>
 <div class="row hint"><button id="saveBackup">Baixar backup</button><button id="recoverRaw" hidden>Baixar dados locais para recuperação</button><button id="downloadCheckpoint">Baixar cópia local anterior</button><button id="loadBackup">Restaurar backup</button><input id="backupFile" type="file" accept=".json,application/json" hidden></div>
+<hr>
+<h2>Conta de nuvem</h2>
+<p class="muted">Com a conta de nuvem, os dados deste aparelho sincronizam com os outros aparelhos da empresa (computador e celulares). O app continua funcionando sem internet: tudo é gravado neste aparelho primeiro e a nuvem só encontra os aparelhos quando há conexão. As senhas de acesso deste aparelho <strong>nunca</strong> vão para a nuvem.</p>
+<p id="nuvemStatus" role="status">Nuvem: verificando…</p>
+<div id="nuvemFormBox">
+<form id="nuvemFormAcesso" class="fields hint">
+<label>E-mail da conta de nuvem<input name="email" type="email" maxlength="160" autocomplete="username" required></label>
+<label>Senha da conta de nuvem<input name="senha" type="password" maxlength="120" autocomplete="current-password" required></label>
+<div class="row"><button class="primary" type="submit">Entrar na nuvem</button><button type="button" id="nuvemCriarConta">Criar conta de nuvem</button></div>
+<p class="muted">A conta de nuvem é diferente do código e da senha de abertura deste aparelho. Quem usa mais de um aparelho entra com a mesma conta de nuvem em todos.</p>
+</form>
+</div>
+<div id="nuvemPainel" hidden>
+<p id="nuvemEmpresaInfo" class="hint"></p>
+<p id="nuvemMembros" class="hint muted"></p>
+<div class="row hint">
+<button type="button" id="nuvemSincronizar" class="primary">Sincronizar agora</button>
+<button type="button" id="nuvemMigrar">Enviar os dados deste aparelho para a nuvem</button>
+<button type="button" id="nuvemBaixar">Baixar os dados da nuvem para este aparelho</button>
+<button type="button" id="nuvemSair">Sair da nuvem</button>
+</div>
+<form id="nuvemFormConvite" class="fields hint">
+<label>E-mail de quem terá acesso<input name="email" type="email" maxlength="160" required></label>
+<label>Tipo de acesso<select name="papel"><option value="financeiro">Financeiro</option><option value="dono">Dono</option></select></label>
+<div class="row"><button type="submit">Adicionar acesso</button></div>
+<p class="muted">A pessoa cria a conta de nuvem dela neste mesmo app, com o e-mail convidado, e o acesso é liberado automaticamente no próximo acesso dela.</p>
+</form>
+<p id="nuvemDiagnostico" class="muted hint"></p>
+</div>
 </section>
 <section id="access" class="panel" hidden>
 <h2>Usuários e segurança</h2>
@@ -801,7 +830,7 @@ hr {border:0;border-top:1px solid var(--line);margin:22px 0}
 <div class="scroll"><table><thead><tr><th>Cliente</th><th>Contato</th><th>Ações</th></tr></thead><tbody id="walkinRows"></tbody></table></div>
 </section>
 </main>
-<footer class="kinfor-footer"><div class="footer-inner"><div><strong>K’Infor Sistema PDV e Delivery</strong><br><small>Versão 1.63.1 · Interna · © 2026 K’INFOR · Todos os direitos reservados</small></div><div class="footer-contacts">
+<footer class="kinfor-footer"><div class="footer-inner"><div><strong>K’Infor Sistema PDV e Delivery</strong><br><small>Versão 1.64.0 · Interna · © 2026 K’INFOR · Todos os direitos reservados</small></div><div class="footer-contacts">
 <a href="https://www.kinfor.com.br" target="_blank" rel="noopener">www.kinfor.com.br</a>
 
 <a href="mailto:kinforsistema@gmail.com">kinforsistema@gmail.com</a>
@@ -2845,6 +2874,7 @@ issuerForm.onsubmit=event=>{
 function notice(message) { el('notice').textContent=message; }
 // Valida e grava uma versão inteira do estado. A comparação com o registro lido evita sobrescrever mudanças já observadas em outra aba.
 function persist(next,message,restoring=false) {
+ const nuvemEstadoAntes=state;
  if(storageNeedsRecovery&&!restoring) {
   notice('A gravação está suspensa. Entre como administrador para restaurar um backup válido.');
   return false;
@@ -2875,6 +2905,7 @@ function persist(next,message,restoring=false) {
  syncLedgerOpening();
  draw();
  notice(message);
+ try{nuvemAoPersistir(nuvemEstadoAntes,next);}catch{}
  return true;
 }
 
@@ -2926,7 +2957,7 @@ function switchTab(id) {
  if(id==='reports') drawReport();
  if(id==='chartReports') drawChartReports();
  if(id==='pendingHub') drawPendingHub();
- if(id==='settings') {syncGmailSettings();drawBankSettings();syncSignatureSettings();syncKPixPreferences();syncFiscalSettings();}
+ if(id==='settings') {syncGmailSettings();drawBankSettings();syncSignatureSettings();syncKPixPreferences();syncFiscalSettings();try{nvDesenharPainelNuvem();}catch{}}
  if(id==='sales') drawQuotes();
  if(id==='service') drawVisits();
  if(id==='operations') drawOperations();
@@ -8788,7 +8819,7 @@ async function printService(markup,withSignature=false,immediate=false) {
  window.print();
 }
 
-const appDocumentVersion='1.63.1';
+const appDocumentVersion='1.64.0';
 const appDocumentEdition='Interna';
 function documentVersionText() {return 'KPix Financeiro · Versão '+appDocumentVersion+' · '+appDocumentEdition;}
 function documentVersionFooter() {return '<p class="document-version">'+escaped(documentVersionText())+'<span>'+escaped(supportFooter)+'</span></p>';}
@@ -11175,7 +11206,7 @@ el('printDdaPage').onclick=()=>{
  view.document.write('<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Boletos recebidos</title><style>body{font:15px system-ui;margin:2rem}article{border-bottom:1px solid #bbb;break-inside:avoid}</style><h1>Boletos recebidos</h1><p>Titular '+escaped(query.taxId)+' · '+(query.environment==='production'?'Produção':'Homologação')+'</p>'+rows.map(doc=>
   '<article><h2>'+escaped(doc.party)+'</h2><p>'+escaped(doc.number)+' · '+brl(doc.amountCents)+' · '+escaped(doc.status)+'</p>'+
   (Array.isArray(doc.obligations)?doc.obligations:[]).filter(p=>p&&validDate(p.dueOn)).map(p=>'<p>Vencimento '+date(p.dueOn)+(p.digitableLine?' · '+escaped(p.digitableLine):'')+'</p>').join('')+'</article>').join('')+
-  '<p>KPix Financeiro 1.63.1<br>Suporte (85) 98765-3651 · www.kinfor.com.br</p></html>');
+  '<p>KPix Financeiro 1.64.0<br>Suporte (85) 98765-3651 · www.kinfor.com.br</p></html>');
  view.document.close();
  view.print();
 };
@@ -12023,6 +12054,615 @@ state=migratePixKeys(state);
   localStorage.setItem('kpix-correcao-20261208','1');
  } catch { /* a correção nunca pode impedir a abertura do app */ }
 })();
+
+// =====================================================================
+// NUVEM DO KPIX (v1.64.0) — sincronização Firebase atrás da interface
+// única KpixNuvem (desenho: desenho-nuvem-firebase-2026-12-08.md).
+// O app continua local e offline: a nuvem é aditiva, inicializa de
+// forma preguiçosa e silenciosa DEPOIS do login local, e nenhuma tela,
+// salvamento ou login local espera rede ou conta de nuvem. As senhas
+// locais (PBKDF2) e os papéis por aparelho NUNCA sincronizam.
+// =====================================================================
+const nvConfigFirebase={apiKey:'AIzaSyBjbYOr_OOioZ8CYfAuU5C7f_7B0NltBTM',authDomain:'kpix-financeiro.firebaseapp.com',projectId:'kpix-financeiro',storageBucket:'kpix-financeiro.firebasestorage.app',messagingSenderId:'274192715271',appId:'1:274192715271:web:a0137915865ad2e8dba4a2'};
+const nvMetaKey=storageKey+'-sync-meta';
+const nvDiagKey=storageKey+'-sync-diag';
+const nvEmpresaCacheKey='kpix-nuvem-empresa';
+// bankConnections NÃO entra aqui: no estado ele é um MAPA de configuração
+// (provedor:ambiente → {url}), não uma lista de registros — ele viaja
+// dentro do documento config/geral, como os demais ajustes do estado.
+const nvColecoesBase=['clients','bills','quotes','visits','techReports','products','recipes','stock','ledger','pixKeys','earnings','orders','walkins','licenses','resellers','suppliers','purchaseInvoices','payouts','salesTargets','workdays','staff','notes','settlements'];
+let nvSdk=null,nvAuth=null,nvDb=null,nvUser=null,nvEmpresaId=null;
+let nvSincronizando=false,nvBootFeito=false,nvUltimoErro='',nvUltimaSync=null,nvUltimoCiclo=0,nvCicloTimer=null,nvEmpresaDados=null;
+
+function nvColecoes(st){ const s=new Set(nvColecoesBase); for(const k of Object.keys(st||{})) if(Array.isArray(st[k])&&k!=='audit') s.add(k); return [...s]; }
+function nvIdRegistro(col,rec){ if(col==='recipes') return String(rec.product); if(col==='settlements') return (String(rec.month)+':'+normalized(String(rec.method))).replace(/\//g,'-'); return String(rec.id); }
+function nvChave(col,id){ return col+''+id; }
+function nvClonar(v){ return v===undefined?undefined:JSON.parse(JSON.stringify(v)); }
+function nvCanonico(v){ if(v===null||typeof v!=='object') return JSON.stringify(v); if(Array.isArray(v)) return '['+v.map(nvCanonico).join(',')+']'; return '{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+nvCanonico(v[k])).join(',')+'}'; }
+async function nvHash(texto){ const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(texto)); return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join(''); }
+async function nvHashRegistro(rec){ return nvHash(nvCanonico(rec)); }
+// O mapa de sincronia vive num objeto ÚNICO em memória (carregado uma
+// vez) e é persistido a cada mudança. Cópias separadas eram um defeito:
+// um ciclo de sincronia em andamento segurava uma foto antiga do mapa e,
+// ao salvar no fim, apagava o que o gancho do persist() tinha acabado de
+// registrar (lápides pendentes e carimbos de edição se perdiam).
+let nvMetaCache=null;
+function nvMeta(){ if(nvMetaCache) return nvMetaCache; let m=null; try{ m=JSON.parse(localStorage.getItem(nvMetaKey)||'null'); }catch{} nvMetaCache=(m&&typeof m==='object')?{reg:m.reg||{},marca:Number(m.marca)||0,vinculada:!!m.vinculada,lap:m.lap||{},lapPendentes:Array.isArray(m.lapPendentes)?m.lapPendentes:[],geral:m.geral||null,assinatura:m.assinatura||null,logomarca:m.logomarca||null}:{reg:{},marca:0,vinculada:false,lap:{},lapPendentes:[],geral:null,assinatura:null,logomarca:null}; return nvMetaCache; }
+function nvSalvarMeta(m){ if(m&&typeof m==='object') nvMetaCache=m; try{ localStorage.setItem(nvMetaKey,JSON.stringify(nvMetaCache)); }catch{} }
+function nvDiag(){ try{ const d=JSON.parse(localStorage.getItem(nvDiagKey)||'[]'); return Array.isArray(d)?d:[]; }catch{ return []; } }
+function nvRegistrarDiag(entrada){ try{ const d=nvDiag(); d.push({quando:new Date().toISOString(),...entrada}); while(d.length>50) d.shift(); localStorage.setItem(nvDiagKey,JSON.stringify(d)); }catch{} }
+function nvGeralDe(st){ const g={}; for(const k of Object.keys(st||{})){ if(Array.isArray(st[k])) continue; if(k==='documentSignature'||k==='customLogo') continue; g[k]=st[k]; } return g; }
+function nvProjecao(st){ const p={geral:nvGeralDe(st),assinatura:st.documentSignature??null,logomarca:st.customLogo??null,colecoes:{}}; for(const col of nvColecoes(st)){ const mapa={}; for(const rec of (st[col]??[])) mapa[nvIdRegistro(col,rec)]=rec; p.colecoes[col]=mapa; } return p; }
+async function nvHashEstado(st){ return nvHash(nvCanonico(nvProjecao(st))); }
+// Um registro só pode virar mapa do Firestore se não tiver chaves com
+// '.' ou '/', chaves reservadas '__…__', matrizes dentro de matrizes nem
+// valores indefinidos. Quem não passa vai como texto JSON (dadosJson) e
+// volta idêntico na leitura — o registro nunca é alterado.
+function nvRegistroSeguro(v){
+ if(v===undefined) return false;
+ if(v===null||typeof v!=='object') return true;
+ if(Array.isArray(v)) return v.every(x=>!Array.isArray(x)&&nvRegistroSeguro(x));
+ return Object.keys(v).every(k=>k&&!k.includes('.')&&!k.includes('/')&&!/^__.*__$/.test(k)&&nvRegistroSeguro(v[k]));
+}
+function nvEnvelope(rec){ return nvRegistroSeguro(rec)?{dados:nvClonar(rec)}:{dadosJson:JSON.stringify(rec)}; }
+function nvDesenvelopar(d){ if(d&&typeof d.dadosJson==='string') return JSON.parse(d.dadosJson); return d?d.dados:undefined; }
+
+// ------------------------- adaptador Firebase -------------------------
+async function nvIniciarSdk(){
+ if(nvSdk) return nvSdk;
+ // Base do SDK: produção é o CDN do Google; as suítes automatizadas
+ // apontam para a cópia local servida no ambiente de teste.
+ let base='https://www.gstatic.com/firebasejs/10.12.2/';
+ try{ base=localStorage.getItem('kpix-nuvem-sdk')||base; }catch{}
+ const [modApp,modAuth,modFs]=await Promise.all([import(base+'firebase-app.js'),import(base+'firebase-auth.js'),import(base+'firebase-firestore.js')]);
+ const app=modApp.initializeApp(nvConfigFirebase);
+ nvAuth=modAuth.getAuth(app);
+ nvDb=modFs.getFirestore(app);
+ try{
+  const emu=localStorage.getItem('kpix-nuvem-emulador');
+  if(emu){ const cfg=emu==='1'?{}:JSON.parse(emu);
+   modAuth.connectAuthEmulator(nvAuth,cfg.auth||'http://127.0.0.1:9099',{disableWarnings:true});
+   modFs.connectFirestoreEmulator(nvDb,cfg.fsHost||'127.0.0.1',Number(cfg.fsPort)||8080);
+  }
+ }catch{}
+ nvSdk={app:modApp,auth:modAuth,fs:modFs};
+ return nvSdk;
+}
+function nvRefEmpresa(){ const fs=nvSdk.fs; return fs.doc(nvDb,'empresas',nvEmpresaId); }
+function nvRefCol(col,id){ const fs=nvSdk.fs; return fs.doc(nvDb,'empresas',nvEmpresaId,col,id); }
+function nvRefLapide(col,id){ const fs=nvSdk.fs; return fs.doc(nvDb,'empresas',nvEmpresaId,'lapides',(col+'__'+id).replace(/\//g,'-')); }
+
+// Interface única da nuvem (o app só conhece isto — a troca futura para
+// PocketBase/VPS é de adaptador, não de app).
+const KpixNuvem={
+ async entrar(email,senha){ await nvIniciarSdk(); const fs=nvSdk.auth; const cred=await fs.signInWithEmailAndPassword(nvAuth,email,senha); nvUser=cred.user; return {uid:nvUser.uid,email:nvUser.email}; },
+ async criarConta(email,senha){ await nvIniciarSdk(); const fs=nvSdk.auth; const cred=await fs.createUserWithEmailAndPassword(nvAuth,email,senha); nvUser=cred.user; try{ await fs.sendEmailVerification(nvUser); }catch{} return {uid:nvUser.uid,email:nvUser.email}; },
+ async sair(){ if(!nvAuth) return; try{ await nvSdk.auth.signOut(nvAuth); }catch{} nvUser=null; nvEmpresaId=null; nvEmpresaDados=null; },
+ sessao(){ return nvUser?{uid:nvUser.uid,email:nvUser.email}:null; },
+ async criarEmpresa(resumo){
+  await nvIniciarSdk(); const fs=nvSdk.fs;
+  const ref=fs.doc(fs.collection(nvDb,'empresas'));
+  await fs.setDoc(ref,{nome:String(resumo?.nome||''),doc:String(resumo?.doc||''),esquema:1,criadaEm:fs.serverTimestamp(),membros:{[nvUser.uid]:'dono'}});
+  nvEmpresaId=ref.id;
+  try{ localStorage.setItem(nvEmpresaCacheKey,nvEmpresaId); }catch{}
+  await fs.setDoc(fs.doc(nvDb,'usuarios',nvUser.uid),{empresaId:nvEmpresaId,email:nvUser.email});
+  return nvEmpresaId;
+ },
+ async convidar(email,papel){
+  await nvIniciarSdk(); const fs=nvSdk.fs; if(!nvEmpresaId) throw Error('Nenhuma empresa vinculada neste aparelho.');
+  await fs.setDoc(fs.doc(nvDb,'convites',String(email).trim().toLowerCase()),{empresaId:nvEmpresaId,papel:papel==='dono'?'dono':'financeiro',criadoPor:nvUser.uid,criadoEm:fs.serverTimestamp()});
+ },
+ // mudancas: {upserts:[{col,id,rec}], lapides:[{col,id}], apagarLapides:[{col,id}],
+ //            geral, assinatura, logomarca, metaSincronia, empresaCampos}
+ // Devolve {carimbo} = maior carimbo de servidor confirmado nos lotes.
+ async enviar(m){
+  await nvIniciarSdk(); const fs=nvSdk.fs; if(!nvEmpresaId) throw Error('Nenhuma empresa vinculada neste aparelho.');
+  const escritas=[];
+  for(const u of (m.upserts||[])) escritas.push({ref:nvRefCol(u.col,u.id),dados:{...nvEnvelope(u.rec),atualizadoEm:fs.serverTimestamp(),origem:nvUser.uid}});
+  for(const l of (m.lapides||[])) escritas.push({ref:nvRefLapide(l.col,l.id),dados:{colecao:l.col,registroId:l.id,apagadoEm:fs.serverTimestamp(),origem:nvUser.uid}});
+  for(const l of (m.apagarLapides||[])) escritas.push({ref:nvRefLapide(l.col,l.id),apagar:true});
+  if(m.geral!==undefined&&m.geral!==null) escritas.push({ref:(()=>{return fs.doc(nvDb,'empresas',nvEmpresaId,'config','geral');})(),dados:{dados:nvClonar(m.geral),atualizadoEm:fs.serverTimestamp(),origem:nvUser.uid}});
+  if(m.assinatura!==undefined) escritas.push({ref:fs.doc(nvDb,'empresas',nvEmpresaId,'config','assinatura'),dados:{documentSignature:m.assinatura??null,atualizadoEm:fs.serverTimestamp(),origem:nvUser.uid}});
+  if(m.logomarca!==undefined) escritas.push({ref:fs.doc(nvDb,'empresas',nvEmpresaId,'config','logomarca'),dados:{customLogo:m.logomarca??null,atualizadoEm:fs.serverTimestamp(),origem:nvUser.uid}});
+  if(m.metaSincronia) escritas.push({ref:fs.doc(nvDb,'empresas',nvEmpresaId,'meta','sincronia'),dados:{...m.metaSincronia,atualizadoEm:fs.serverTimestamp(),origem:nvUser.uid}});
+  if(m.empresaCampos) escritas.push({ref:nvRefEmpresa(),dados:m.empresaCampos,mesclar:true});
+  let carimbo=0;
+  for(let i=0;i<escritas.length;i+=450){
+   const lote=escritas.slice(i,i+450); const batch=fs.writeBatch(nvDb); let primeiraRef=null;
+   for(const e of lote){ if(e.apagar) batch.delete(e.ref); else if(e.mesclar) batch.set(e.ref,e.dados,{merge:true}); else batch.set(e.ref,e.dados); if(!primeiraRef&&!e.apagar) primeiraRef=e.ref; }
+   await batch.commit();
+   if(primeiraRef){ try{ const snap=await fs.getDoc(primeiraRef); const t=snap.data()?.atualizadoEm?.toMillis?.()||snap.data()?.criadaEm?.toMillis?.()||0; if(t>carimbo) carimbo=t; }catch{} }
+  }
+  if(!carimbo) carimbo=Date.now();
+  return {carimbo};
+ },
+ // Baixa tudo que mudou depois de `desdeMs` (0 = tudo). Devolve também
+ // os documentos de configuração e o documento-raiz da empresa.
+ async baixar(desdeMs){
+  await nvIniciarSdk(); const fs=nvSdk.fs; if(!nvEmpresaId) throw Error('Nenhuma empresa vinculada neste aparelho.');
+  const desde=fs.Timestamp.fromMillis(Number(desdeMs)||0);
+  const saida={registros:[],lapides:[],geral:null,geralU:0,assinatura:undefined,assinaturaU:0,logomarca:undefined,logomarcaU:0,empresa:null,novaMarca:Number(desdeMs)||0};
+  const marca=t=>{ if(t>saida.novaMarca) saida.novaMarca=t; };
+  // Leituras SEMPRE do servidor (nunca do cache do SDK): depois de um
+  // período offline, o cache pode estar velho e um ciclo que mescla
+  // contra o cache empurraria a versão local por cima de uma remota
+  // mais nova. Se o servidor não responde, a leitura falha e o ciclo
+  // inteiro é adiado — nada é enviado com base em dado velho.
+  // Ao voltar a conexão, o SDK leva alguns segundos para restabelecer
+  // o canal; por isso a leitura do servidor insiste algumas vezes com
+  // pausas crescentes antes de desistir (erro de permissão não insiste).
+  const doServidor=async ler=>{
+   let ultimo;
+   for(let t=0;t<4;t++){
+    try{ return await ler(); }
+    catch(e){ ultimo=e; const m=String(e?.message||e); if(!/from server|unavailable|offline|network/i.test(m)||t===3) throw e; await new Promise(r=>setTimeout(r,2500*(t+1))); }
+   }
+   throw ultimo;
+  };
+  for(const col of nvColecoesBase){
+   const q=fs.query(fs.collection(nvDb,'empresas',nvEmpresaId,col),fs.where('atualizadoEm','>',desde));
+   const snap=await doServidor(()=>fs.getDocsFromServer(q));
+   snap.forEach(d=>{ const dados=d.data(); const u=dados.atualizadoEm?.toMillis?.()||0; marca(u); const rec=nvDesenvelopar(dados); if(rec!==undefined) saida.registros.push({col,id:d.id,dados:rec,u}); });
+  }
+  const ql=fs.query(fs.collection(nvDb,'empresas',nvEmpresaId,'lapides'),fs.where('apagadoEm','>',desde));
+  const snapL=await doServidor(()=>fs.getDocsFromServer(ql));
+  snapL.forEach(d=>{ const dados=d.data(); const u=dados.apagadoEm?.toMillis?.()||0; marca(u); if(dados.colecao&&dados.registroId) saida.lapides.push({col:dados.colecao,id:String(dados.registroId),u}); });
+  const [g,a,l,e]=await Promise.all([
+   doServidor(()=>fs.getDocFromServer(fs.doc(nvDb,'empresas',nvEmpresaId,'config','geral'))),
+   doServidor(()=>fs.getDocFromServer(fs.doc(nvDb,'empresas',nvEmpresaId,'config','assinatura'))),
+   doServidor(()=>fs.getDocFromServer(fs.doc(nvDb,'empresas',nvEmpresaId,'config','logomarca'))),
+   doServidor(()=>fs.getDocFromServer(nvRefEmpresa()))
+  ]);
+  if(g.exists()){ const d=g.data(); saida.geral=d.dados??null; saida.geralU=d.atualizadoEm?.toMillis?.()||0; marca(saida.geralU); }
+  if(a.exists()){ const d=a.data(); saida.assinatura=d.documentSignature??null; saida.assinaturaU=d.atualizadoEm?.toMillis?.()||0; marca(saida.assinaturaU); }
+  if(l.exists()){ const d=l.data(); saida.logomarca=d.customLogo??null; saida.logomarcaU=d.atualizadoEm?.toMillis?.()||0; marca(saida.logomarcaU); }
+  if(e.exists()) saida.empresa=e.data();
+  return saida;
+ }
+};
+window.KpixNuvem=KpixNuvem;
+
+// ------------------------- motor de sincronia -------------------------
+// Adoção de estado vindo da nuvem: mesmo caminho de gravação do
+// persist(), mas sem auditoria nova e sem reenfileirar push do que
+// acabou de chegar (os hashes do mapa são atualizados por quem chama).
+function aplicarMesclagemRemota(next){
+ if(storageNeedsRecovery) return false;
+ let candidato;
+ try{ candidato=migratePixKeys({...next,edition:appDocumentEdition}); }catch{ return false; }
+ if(!validBackup(candidato)) return false;
+ try{
+  const serialized=JSON.stringify(candidato);
+  kpixArmazem.setItem(storageKey,serialized);
+  lastStoredState=serialized;
+ }catch{ return false; }
+ state=candidato;
+ try{ syncLedgerOpening(); }catch{}
+ draw();
+ return true;
+}
+
+function nvMapaColecao(st,col){ const m=new Map(); for(const rec of (st[col]??[])) m.set(nvIdRegistro(col,rec),rec); return m; }
+
+// Mescla o delta remoto no estado local (LWW por registro, lápides,
+// colisão de sequence). Devolve true se adotou um estado novo.
+async function nvMesclar(remoto,meta){
+ const candidato=nvClonar(state);
+ let seqTrabalho=Math.max(Number(candidato.sequence)||0,Number(remoto.geral?.sequence)||0);
+ const mapas={}; const mapaDe=col=>{ if(!mapas[col]) mapas[col]=nvMapaColecao(candidato,col); return mapas[col]; };
+ let mudou=false;
+ // 1) lápides remotas: apagam o local só se forem mais novas que ele;
+ //    edição local posterior à lápide ressuscita o registro.
+ for(const lap of remoto.lapides){
+  const chave=nvChave(lap.col,lap.id); const entrada=meta.reg[chave];
+  meta.lap[chave]=Math.max(meta.lap[chave]||0,lap.u);
+  const mapa=mapaDe(lap.col);
+  if(mapa.has(lap.id)){
+   const localSujo=entrada&&entrada.lu&&entrada.lu>lap.u;
+   if(!localSujo&&(lap.u>(entrada?.u||0)||!entrada)){
+    mapa.delete(lap.id); delete meta.reg[chave]; mudou=true;
+   }
+  }
+ }
+ // 2) registros remotos
+ const chavePar=new Map(); // (cliente|mês|kind) das cobranças do candidato
+ const indicePar=()=>{ chavePar.clear(); for(const b of (candidato.bills??[])) chavePar.set(b.client+'|'+(b.kind==='implementation'?'implementation':b.month),b.id); };
+ indicePar();
+ for(const item0 of remoto.registros){
+  let item=item0;
+  if(item.col==='bills'){
+   const existente=mapaDe('bills').get(item.id);
+   if(existente&&(existente.client!==item.dados.client||existente.month!==item.dados.month||(existente.kind||'')!==(item.dados.kind||''))){
+    // Mesmo ID, cobranças DIFERENTES (dois aparelhos offline geraram o
+    // mesmo K…): quem já está na nuvem fica com o ID; a cobrança LOCAL
+    // divergente é renumerada com o próximo sequence livre (e segue
+    // suja, para subir com o novo ID). Cobrança nunca é descartada.
+    const mapaB=mapaDe('bills');
+    let novo=''; do{ novo='K'+(++seqTrabalho).toString(36).toUpperCase().padStart(6,'0'); }while(mapaB.has(novo));
+    nvRegistrarDiag({tipo:'renumeracao-cobranca',colecao:'bills',id:item.id,registro:{de:item.id,para:novo}});
+    const renumerada={...existente,id:novo};
+    mapaB.delete(item.id); mapaB.set(novo,renumerada);
+    const chaveAntiga=nvChave('bills',item.id);
+    if(meta.reg[chaveAntiga]){ meta.reg[nvChave('bills',novo)]={...meta.reg[chaveAntiga]}; delete meta.reg[chaveAntiga]; }
+    chavePar.set(renumerada.client+'|'+(renumerada.kind==='implementation'?'implementation':renumerada.month),novo);
+   }
+  }
+  const chave=nvChave(item.col,item.id); const entrada=meta.reg[chave];
+  const lapU=meta.lap[chave]||0;
+  if(lapU>item.u) continue; // lápide mais nova que o registro: não ressuscita
+  const mapa=mapaDe(item.col); const local=mapa.get(item.id);
+  const hashRemoto=await nvHashRegistro(item.dados);
+  if(!local){
+   if(item.col==='bills'){
+    const par=item.dados.client+'|'+(item.dados.kind==='implementation'?'implementation':item.dados.month);
+    const existente=chavePar.get(par);
+    if(existente&&existente!==item.id){
+     // mesmo (cliente, mês) com outro ID: fica a de carimbo maior; a
+     // outra vai para o diagnóstico, nunca some silenciosamente.
+     const localPar=(candidato.bills??[]).find(b=>b.id===existente);
+     const entradaPar=meta.reg[nvChave('bills',existente)];
+     if(localPar&&(entradaPar?.u||0)>=item.u){ nvRegistrarDiag({tipo:'duplicidade-cobranca',colecao:'bills',id:item.id,registro:item.dados}); continue; }
+     if(localPar){ nvRegistrarDiag({tipo:'duplicidade-cobranca',colecao:'bills',id:existente,registro:localPar}); mapa.delete(existente); delete meta.reg[nvChave('bills',existente)]; }
+    }
+   }
+   mapa.set(item.id,item.dados); meta.reg[chave]={u:item.u,h:hashRemoto,lu:0}; mudou=true; continue;
+  }
+  const hashLocal=await nvHashRegistro(local);
+  if(entrada&&entrada.h===hashLocal){
+   // local limpo: conteúdo diferente vindo da nuvem substitui o local;
+   // conteúdo igual só atualiza o carimbo conhecido (supressão de eco)
+   if(hashRemoto!==hashLocal){ mapa.set(item.id,item.dados); meta.reg[chave]={u:item.u,h:hashRemoto,lu:0}; mudou=true; }
+   else if(item.u>(entrada.u||0)) meta.reg[chave]={u:item.u,h:hashLocal,lu:0};
+   continue;
+  }
+  // local sujo (mudança ainda não enviada) e remoto também mudou: LWW
+  const luLocal=entrada?.lu||0;
+  if(item.u>=luLocal){
+   nvRegistrarDiag({tipo:'conflito',colecao:item.col,id:item.id,registro:local});
+   mapa.set(item.id,item.dados); meta.reg[chave]={u:item.u,h:hashRemoto,lu:0}; mudou=true;
+  }
+  // senão o local vence e será enviado no push deste mesmo ciclo
+ }
+ // 3) colisão de ID de cobrança com conteúdo diferente: a remota que
+ //    não pôde entrar com o próprio ID é renumerada (nunca descartada).
+ //    (Tratada acima pela adoção direta; aqui só garantimos o sequence.)
+ // 4) remonta os arrays do candidato a partir dos mapas tocados
+ for(const col of Object.keys(mapas)) candidato[col]=[...mapas[col].values()];
+ // 5) config/geral: LWW por documento; sequence sempre pelo máximo
+ if(remoto.geral){
+  const geralLocal=nvGeralDe(state); const hashGeralLocal=await nvHash(nvCanonico(geralLocal));
+  const gMeta=meta.geral||{h:null,u:0,lu:0};
+  const localSujo=gMeta.h!==hashGeralLocal;
+  const hashGeralRemoto=await nvHash(nvCanonico(remoto.geral));
+  if(hashGeralRemoto===hashGeralLocal){ if(remoto.geralU>(gMeta.u||0)) meta.geral={h:hashGeralLocal,u:remoto.geralU,lu:0}; }
+  else if(!localSujo||remoto.geralU>=(gMeta.lu||0)){
+   if(localSujo&&remoto.geralU>(gMeta.u||0)) nvRegistrarDiag({tipo:'conflito-config',colecao:'config',id:'geral',registro:geralLocal});
+   for(const k of Object.keys(remoto.geral)) if(!Array.isArray(remoto.geral[k])) candidato[k]=remoto.geral[k];
+   meta.geral={h:await nvHash(nvCanonico(nvGeralDe(candidato))),u:remoto.geralU,lu:0};
+   mudou=true;
+  }
+  candidato.sequence=Math.max(Number(candidato.sequence)||0,Number(remoto.geral.sequence)||0,seqTrabalho);
+ }
+ // 6) assinatura e logomarca (documentos de config separados)
+ for(const par of [['documentSignature','assinatura','assinaturaU'],['customLogo','logomarca','logomarcaU']]){
+  const [campo,chaveMeta,chaveU]=par;
+  if(remoto[chaveMeta]===undefined) continue;
+  const valorRemoto=remoto[chaveMeta]??null; const uRemoto=remoto[chaveU]||0;
+  const valorLocal=state[campo]??null; const hashLocal=await nvHash(nvCanonico(valorLocal));
+  const m=meta[chaveMeta]||{h:null,u:0,lu:0}; const localSujo=m.h!==hashLocal;
+  if(localSujo&&uRemoto<(m.lu||0)) continue; // local mais novo vence
+  if(valorRemoto!==valorLocal){ candidato[campo]=valorRemoto??undefined; mudou=true; }
+  meta[chaveMeta]={h:await nvHash(nvCanonico(valorRemoto)),u:uRemoto,lu:0};
+ }
+ candidato.sequence=Math.max(Number(candidato.sequence)||0,seqTrabalho);
+ if(candidato.sequence!==(state.sequence||0)) mudou=true;
+ if(!mudou) return false;
+ // renumeração de segurança: IDs de cobrança duplicados no candidato
+ // (dois aparelhos offline com o mesmo K…) — a segunda ocorrência é
+ // renumerada com o próximo sequence livre; cobrança nunca some.
+ const vistos=new Set(); let renumerou=false;
+ for(const b of (candidato.bills??[])){
+  if(vistos.has(b.id)){
+   let novo=''; do{ novo='K'+(++seqTrabalho).toString(36).toUpperCase().padStart(6,'0'); }while(vistos.has(novo)||(candidato.bills??[]).some(x=>x.id===novo));
+   nvRegistrarDiag({tipo:'renumeracao-cobranca',colecao:'bills',id:b.id,registro:{de:b.id,para:novo}});
+   b.id=novo; renumerou=true;
+  }
+  vistos.add(b.id);
+ }
+ if(renumerou) candidato.sequence=Math.max(Number(candidato.sequence)||0,seqTrabalho);
+ if(!aplicarMesclagemRemota(candidato)){
+  nvRegistrarDiag({tipo:'mesclagem-recusada',colecao:'',id:'',registro:null});
+  nvUltimoErro='A sincronização recebeu dados que não passaram na validação local; nada foi alterado neste aparelho.';
+  return false;
+ }
+ return true;
+}
+
+// Envia o que está sujo (hash local ≠ hash confirmado), as lápides
+// pendentes e a configuração alterada. Atualiza o mapa ao confirmar.
+async function nvEnviarPendentes(meta){
+ const mud={upserts:[],lapides:[],apagarLapides:[]};
+ for(const col of nvColecoes(state)){
+  for(const rec of (state[col]??[])){
+   const id=nvIdRegistro(col,rec); const chave=nvChave(col,id); const h=await nvHashRegistro(rec); const entrada=meta.reg[chave];
+   if(!entrada||entrada.h!==h) mud.upserts.push({col,id,rec});
+   if(meta.lap[chave]) mud.apagarLapides.push({col,id});
+  }
+ }
+ for(const l of (meta.lapPendentes||[])) mud.lapides.push({col:l.col,id:l.id});
+ const geral=nvGeralDe(state); const hashGeral=await nvHash(nvCanonico(geral));
+ if(!meta.geral||meta.geral.h!==hashGeral) mud.geral=geral;
+ const hashSig=await nvHash(nvCanonico(state.documentSignature??null));
+ if(!meta.assinatura||meta.assinatura.h!==hashSig) mud.assinatura=state.documentSignature??null;
+ const hashLogo=await nvHash(nvCanonico(state.customLogo??null));
+ if(!meta.logomarca||meta.logomarca.h!==hashLogo) mud.logomarca=state.customLogo??null;
+ if(!mud.upserts.length&&!mud.lapides.length&&!mud.apagarLapides.length&&mud.geral===undefined&&mud.assinatura===undefined&&mud.logomarca===undefined) return false;
+ const {carimbo}=await KpixNuvem.enviar(mud);
+ for(const u of mud.upserts) meta.reg[nvChave(u.col,u.id)]={u:carimbo,h:await nvHashRegistro(u.rec),lu:0};
+ for(const l of mud.lapides){ meta.lap[nvChave(l.col,l.id)]=carimbo; delete meta.reg[nvChave(l.col,l.id)]; }
+ meta.lapPendentes=[];
+ for(const l of mud.apagarLapides) delete meta.lap[nvChave(l.col,l.id)];
+ if(mud.geral!==undefined) meta.geral={h:hashGeral,u:carimbo,lu:0};
+ if(mud.assinatura!==undefined) meta.assinatura={h:hashSig,u:carimbo,lu:0};
+ if(mud.logomarca!==undefined) meta.logomarca={h:hashLogo,u:carimbo,lu:0};
+ return true;
+}
+
+async function nvSincronizar(motivo){
+ if(nvSincronizando||storageNeedsRecovery||!nvUser||!nvEmpresaId) return;
+ const meta=nvMeta(); if(!meta.vinculada) return;
+ nvSincronizando=true; nvDesenharPainelNuvem();
+ try{
+  await kpixArmazem.aguardar();
+  const remoto=await KpixNuvem.baixar(meta.marca||0);
+  if(remoto.empresa) nvEmpresaDados=remoto.empresa;
+  const marcaAntes=meta.marca||0;
+  const adotou=await nvMesclar(remoto,meta);
+  if(!nvUltimoErro){
+   meta.marca=Math.max(marcaAntes,remoto.novaMarca||0);
+   await nvEnviarPendentes(meta);
+   nvUltimaSync=new Date(); nvUltimoErro='';
+  }
+  nvSalvarMeta(meta);
+ }catch(e){ nvUltimoErro=String(e?.message||e); }
+ nvUltimoCiclo=Date.now();
+ nvSincronizando=false; nvDesenharPainelNuvem();
+}
+function nvAgendarCiclo(){ clearTimeout(nvCicloTimer); nvCicloTimer=setTimeout(()=>nvSincronizar('gravacao'),2000); }
+
+// Gancho do persist(): registra exclusões físicas (lápides pendentes) e
+// carimba o horário local das mudanças, para o desempate do LWW.
+function nuvemAoPersistir(antes,depois){
+ try{
+  if(!antes||!depois||antes===depois) return;
+  const meta=nvMeta(); const agora=Date.now(); let tocou=false;
+  for(const col of nvColecoes(depois)){
+   const mapaAntes=nvMapaColecao(antes,col); const mapaDepois=nvMapaColecao(depois,col);
+   for(const [id] of mapaAntes) if(!mapaDepois.has(id)){
+    if(meta.reg[nvChave(col,id)]&&!meta.lapPendentes.some(l=>l.col===col&&l.id===id)){ meta.lapPendentes.push({col,id}); tocou=true; }
+   }
+   for(const [id,rec] of mapaDepois){
+    const anterior=mapaAntes.get(id);
+    if(!anterior||nvCanonico(anterior)!==nvCanonico(rec)){ const chave=nvChave(col,id); const entrada=meta.reg[chave]||{u:0,h:null,lu:0}; entrada.lu=agora; meta.reg[chave]=entrada; tocou=true; }
+   }
+  }
+  if(nvCanonico(nvGeralDe(antes))!==nvCanonico(nvGeralDe(depois))){ const g=meta.geral||{h:null,u:0,lu:0}; g.lu=agora; meta.geral=g; tocou=true; }
+  if((antes.documentSignature??null)!==(depois.documentSignature??null)){ const s=meta.assinatura||{h:null,u:0,lu:0}; s.lu=agora; meta.assinatura=s; tocou=true; }
+  if((antes.customLogo??null)!==(depois.customLogo??null)){ const l=meta.logomarca||{h:null,u:0,lu:0}; l.lu=agora; meta.logomarca=l; tocou=true; }
+  if(tocou) nvSalvarMeta(meta);
+  nvAgendarCiclo();
+ }catch{}
+}
+
+// ------------------- sessão, empresa e convites -------------------
+async function nvDefinirEmpresa(id){
+ nvEmpresaId=id||null;
+ try{ if(id) localStorage.setItem(nvEmpresaCacheKey,id); else localStorage.removeItem(nvEmpresaCacheKey); }catch{}
+ if(id&&nvSdk){ try{ const snap=await nvSdk.fs.getDoc(nvRefEmpresa()); if(snap.exists()) nvEmpresaDados=snap.data(); }catch{} }
+ nvDesenharPainelNuvem();
+}
+// Descobre a empresa do usuário logado: cache do aparelho → documento
+// usuarios/{uid} → convite pelo e-mail (reivindica na hora).
+async function nvResolverEmpresa(){
+ if(!nvUser) return null;
+ await nvIniciarSdk(); const fs=nvSdk.fs;
+ const tentar=async id=>{ if(!id) return false; try{ const snap=await fs.getDoc(fs.doc(nvDb,'empresas',id)); if(snap.exists()&&snap.data().membros&&Object.hasOwn(snap.data().membros,nvUser.uid)){ await nvDefinirEmpresa(id); return true; } }catch{} return false; };
+ let cache=null; try{ cache=localStorage.getItem(nvEmpresaCacheKey); }catch{}
+ if(await tentar(cache)) return nvEmpresaId;
+ try{ const u=await fs.getDoc(fs.doc(nvDb,'usuarios',nvUser.uid)); if(u.exists()&&await tentar(u.data().empresaId)) return nvEmpresaId; }catch{}
+ try{
+  const email=String(nvUser.email||'').toLowerCase();
+  const conv=await fs.getDoc(fs.doc(nvDb,'convites',email));
+  if(conv.exists()){
+   const {empresaId,papel}=conv.data();
+   const ref=fs.doc(nvDb,'empresas',empresaId);
+   await fs.updateDoc(ref,{['membros.'+nvUser.uid]:papel==='dono'?'dono':'financeiro'});
+   await fs.setDoc(fs.doc(nvDb,'usuarios',nvUser.uid),{empresaId,email:nvUser.email});
+   try{ await fs.deleteDoc(fs.doc(nvDb,'convites',email)); }catch{}
+   await nvDefinirEmpresa(empresaId);
+   return nvEmpresaId;
+  }
+ }catch(e){ nvUltimoErro='Convite encontrado, mas a liberação falhou: '+String(e?.message||e); }
+ return null;
+}
+async function nvAposEntrar(){
+ // Atualiza o token antes de resolver a empresa: se o usuário acabou de
+ // confirmar o e-mail, é o token novo que libera a leitura dos convites.
+ try{ if(nvUser) await nvUser.getIdToken(true); }catch{}
+ await nvResolverEmpresa();
+ nvDesenharPainelNuvem();
+ const meta=nvMeta();
+ if(nvEmpresaId&&meta.vinculada) nvAgendarCiclo();
+}
+// Monta um estado completo a partir de uma baixa total (migração e
+// aparelho novo): a base local só empresta o que a nuvem não carrega
+// (auditoria local e chaves fora das coleções).
+function nvMontarEstado(remoto,base){
+ const candidato=nvClonar(base);
+ for(const col of nvColecoesBase) candidato[col]=[];
+ // Lápides também valem na baixa completa: um registro apagado na nuvem
+ // não renasce num aparelho novo (a não ser que tenha sido recriado
+ // depois da exclusão — aí o carimbo dele é maior que o da lápide).
+ const lapU={}; for(const lap of (remoto.lapides??[])){ const k=nvChave(lap.col,lap.id); if(lap.u>(lapU[k]||0)) lapU[k]=lap.u; }
+ for(const item of remoto.registros){ if((lapU[nvChave(item.col,item.id)]||0)>=item.u) continue; if(!Array.isArray(candidato[item.col])) candidato[item.col]=[]; candidato[item.col].push(item.dados); }
+ if(remoto.geral) for(const k of Object.keys(remoto.geral)) if(!Array.isArray(remoto.geral[k])) candidato[k]=remoto.geral[k];
+ if(remoto.assinatura!==undefined) candidato.documentSignature=remoto.assinatura??undefined;
+ if(remoto.logomarca!==undefined) candidato.customLogo=remoto.logomarca??undefined;
+ const seqRemota=Number(remoto.geral?.sequence)||0;
+ let maiorSufixo=0;
+ for(const b of (candidato.bills??[])){ const m=/^K([0-9A-Z]+)$/.exec(b.id||''); if(m){ const n=parseInt(m[1],36); if(Number.isFinite(n)&&n>maiorSufixo) maiorSufixo=n; } }
+ candidato.sequence=Math.max(seqRemota,maiorSufixo);
+ return candidato;
+}
+function nvPreencherMetaDoEstado(meta,st,carimbo,mapaU){
+ meta.reg={}; meta.lap={}; meta.lapPendentes=[];
+ return (async()=>{ for(const col of nvColecoes(st)) for(const rec of (st[col]??[])){ const id=nvIdRegistro(col,rec); meta.reg[nvChave(col,id)]={u:(mapaU&&mapaU[nvChave(col,id)])||carimbo,h:await nvHashRegistro(rec),lu:0}; }
+  meta.geral={h:await nvHash(nvCanonico(nvGeralDe(st))),u:carimbo,lu:0};
+  meta.assinatura={h:await nvHash(nvCanonico(st.documentSignature??null)),u:carimbo,lu:0};
+  meta.logomarca={h:await nvHash(nvCanonico(st.customLogo??null)),u:carimbo,lu:0};
+  meta.marca=carimbo; meta.vinculada=true; nvSalvarMeta(meta); })();
+}
+// ------------------------- migração (§5) -------------------------
+async function nvMigrar(){
+ if(storageNeedsRecovery) return notice('Recupere os dados locais antes de enviar para a nuvem.');
+ if(signedIn?.role!=='admin') return notice('Entre como administrador para enviar os dados para a nuvem.');
+ if(!nvUser) return notice('Entre na conta de nuvem primeiro.');
+ if(!localStorage.getItem('kpix-correcao-20261208')) return notice('Feche e abra o app uma vez antes de migrar (a conferência inicial dos cadastros precisa ter rodado neste aparelho).');
+ await nvIniciarSdk(); const fs=nvSdk.fs;
+ try{ const u=await fs.getDoc(fs.doc(nvDb,'usuarios',nvUser.uid)); if(u.exists()&&u.data().empresaId){ notice('Esta conta já tem uma empresa na nuvem. Use "Baixar os dados da nuvem" neste aparelho.'); return; } }catch{}
+ const contagens={}; let total=0;
+ for(const col of nvColecoes(state)){ const n=(state[col]??[]).length; if(n) contagens[col]=n; total+=n; }
+ const resumo=Object.entries(contagens).map(([k,v])=>v+' '+k).join(' · ');
+ if(!confirm('Enviar os dados DESTE aparelho para a nuvem?\n\n'+resumo+'\nTotal: '+total+' registros.\n\nOs dados deste aparelho não mudam; a nuvem recebe uma cópia conferida.')) return;
+ nvSincronizando=true; nvDesenharPainelNuvem();
+ try{
+  saveLocalCheckpoint(state,true);
+  const empresaId=await KpixNuvem.criarEmpresa({nome:state.issuer?.name||'',doc:state.issuer?.doc||''});
+  const mud={upserts:[],geral:nvGeralDe(state),assinatura:state.documentSignature??null,logomarca:state.customLogo??null};
+  for(const col of nvColecoes(state)) for(const rec of (state[col]??[])) mud.upserts.push({col,id:nvIdRegistro(col,rec),rec});
+  const {carimbo}=await KpixNuvem.enviar(mud);
+  const meta=nvMeta(); await nvPreencherMetaDoEstado(meta,state,carimbo);
+  // prova de ida e volta: baixa tudo e compara contagens + SHA-256
+  const remoto=await KpixNuvem.baixar(0);
+  const montado=nvMontarEstado(remoto,state);
+  const confereContagens=nvColecoes(state).every(col=>(montado[col]??[]).length===(state[col]??[]).length);
+  const hashLocal=await nvHashEstado(state); const hashRemoto=await nvHashEstado(montado);
+  const contagensRemotas={}; for(const col of nvColecoes(montado)){ const n=(montado[col]??[]).length; if(n) contagensRemotas[col]=n; }
+  if(!confereContagens||hashLocal!==hashRemoto){
+   nvUltimoErro='A conferência da migração não bateu (contagens ou hash). A empresa foi criada, mas a migração NÃO foi confirmada; tente de novo — reenviar não duplica nada.';
+   nvRegistrarDiag({tipo:'migracao-nao-confirmada',colecao:'',id:empresaId,registro:{contagens,contagensRemotas,hashLocal,hashRemoto}});
+   notice(nvUltimoErro);
+   return;
+  }
+  await KpixNuvem.enviar({metaSincronia:{contagens,hashEstado:hashLocal,ultimaMigracao:new Date().toISOString()},empresaCampos:{migradoEm:fs.serverTimestamp(),migradoDe:'aparelho-principal'}});
+  nvUltimaSync=new Date(); nvUltimoErro='';
+  notice('Nuvem ativa: '+total+' registros enviados e conferidos (clientes: '+(contagens.clients||0)+' · cobranças: '+(contagens.bills||0)+').');
+ }catch(e){ nvUltimoErro=String(e?.message||e); notice('A migração falhou: '+nvUltimoErro); }
+ nvSincronizando=false; nvDesenharPainelNuvem();
+}
+// ------------------- aparelho novo: baixar tudo -------------------
+async function nvBaixarTudo(){
+ if(storageNeedsRecovery) return notice('Recupere os dados locais antes de baixar da nuvem.');
+ if(!nvUser||!nvEmpresaId) return notice('Entre na conta de nuvem primeiro.');
+ if(!confirm('Baixar os dados da nuvem para ESTE aparelho?\n\nOs cadastros atuais deste aparelho serão substituídos pelos da nuvem (uma cópia local do que está aqui é guardada antes).')) return;
+ nvSincronizando=true; nvDesenharPainelNuvem();
+ try{
+  const remoto=await KpixNuvem.baixar(0);
+  if(remoto.empresa) nvEmpresaDados=remoto.empresa;
+  const montado=nvMontarEstado(remoto,state);
+  if(!validBackup(montado)){ notice('Os dados da nuvem não passaram na validação local; nada foi alterado neste aparelho.'); nvSincronizando=false; nvDesenharPainelNuvem(); return; }
+  saveLocalCheckpoint(state,true);
+  if(!aplicarMesclagemRemota(montado)){ notice('Não foi possível adotar os dados da nuvem neste aparelho.'); nvSincronizando=false; nvDesenharPainelNuvem(); return; }
+  const meta=nvMeta(); const mapaU={}; for(const item of remoto.registros) mapaU[nvChave(item.col,item.id)]=item.u;
+  await nvPreencherMetaDoEstado(meta,montado,remoto.novaMarca||0,mapaU);
+  nvUltimaSync=new Date(); nvUltimoErro='';
+  const total=nvColecoes(montado).reduce((s,col)=>s+(montado[col]??[]).length,0);
+  notice('Dados da nuvem baixados: '+total+' registros ('+(montado.clients?.length||0)+' clientes · '+(montado.bills?.length||0)+' cobranças).');
+ }catch(e){ nvUltimoErro=String(e?.message||e); notice('A baixa da nuvem falhou: '+nvUltimoErro); }
+ nvSincronizando=false; nvDesenharPainelNuvem();
+}
+// ------------------------- painel (Configurações) -------------------------
+function nvDesenharPainelNuvem(){
+ const status=el('nuvemStatus'); if(!status) return;
+ const formBox=el('nuvemFormBox'), painel=el('nuvemPainel'); if(!formBox||!painel) return;
+ const meta=nvMeta(); const diag=nvDiag();
+ if(!nvUser){
+  formBox.hidden=false; painel.hidden=true;
+  status.textContent='Nuvem: nenhuma conta conectada neste aparelho. Os dados estão só neste aparelho.';
+ } else {
+  formBox.hidden=true; painel.hidden=false;
+  const partes=['Conta de nuvem: '+nvUser.email];
+  if(nvEmpresaId) partes.push(meta.vinculada?'empresa vinculada e sincronização ativa':'empresa encontrada — use os botões abaixo para enviar ou baixar os dados');
+  else partes.push('nenhuma empresa vinculada ainda — envie os dados deste aparelho ou peça um convite ao dono');
+  if(nvSincronizando) partes.push('sincronizando…');
+  else if(nvUltimaSync) partes.push('última sincronização: '+nvUltimaSync.toLocaleString('pt-BR'));
+  if(nvUltimoErro) partes.push('último erro: '+nvUltimoErro);
+  status.textContent='Nuvem: '+partes.join(' · ')+'.';
+  const info=el('nuvemEmpresaInfo');
+  if(info) info.textContent=nvEmpresaDados?('Empresa: '+(nvEmpresaDados.nome||'')+(nvEmpresaDados.doc?' · '+nvEmpresaDados.doc:'')+(nvEmpresaDados.migradoEm?' · nuvem ativa desde '+new Date(nvEmpresaDados.migradoEm.toMillis?nvEmpresaDados.migradoEm.toMillis():nvEmpresaDados.migradoEm).toLocaleDateString('pt-BR'):'')):(nvEmpresaId?'Empresa vinculada.':'');
+  const membros=el('nuvemMembros');
+  if(membros){ const m=nvEmpresaDados?.membros||{}; const lista=Object.values(m).length; membros.textContent=nvEmpresaId?('Aparelhos/contas com acesso à mesma base: '+lista+' conta(s) ('+Object.entries(m).map(([uid,papel])=>(uid===nvUser.uid?'você':uid.slice(0,6)+'…')+' · '+papel).join(', ')+').'):''; }
+  const diagEl=el('nuvemDiagnostico');
+  if(diagEl) diagEl.textContent=diag.length?('Diagnóstico da sincronia: '+diag.length+' registro(s) guardado(s) para conferência (conflitos e duplicidades não somem: a versão que perdeu fica salva neste aparelho). Último: '+diag[diag.length-1].tipo+' em '+String(diag[diag.length-1].quando).slice(0,10)+'.'):'';
+  const btnMigrar=el('nuvemMigrar'); if(btnMigrar) btnMigrar.hidden=!!(nvEmpresaId&&meta.vinculada);
+  const btnBaixar=el('nuvemBaixar'); if(btnBaixar) btnBaixar.hidden=!nvEmpresaId;
+ }
+}
+// Liga os controles do painel (chamado uma vez, na carga do módulo).
+(function nvLigarPainel(){
+ const form=el('nuvemFormAcesso'); if(!form) return;
+ form.onsubmit=async evento=>{
+  evento.preventDefault();
+  const f=new FormData(form); const email=String(f.get('email')||'').trim(); const senha=String(f.get('senha')||'');
+  try{ await KpixNuvem.entrar(email,senha); notice('Conta de nuvem conectada: '+email+'.'); await nvAposEntrar(); }
+  catch(e){ notice('Não foi possível entrar na nuvem: '+String(e?.message||e)); }
+ };
+ el('nuvemCriarConta').onclick=async ()=>{
+  const f=new FormData(form); const email=String(f.get('email')||'').trim(); const senha=String(f.get('senha')||'');
+  if(!email||senha.length<6) return notice('Para criar a conta, preencha o e-mail e uma senha de pelo menos 6 caracteres.');
+  try{ await KpixNuvem.criarConta(email,senha); notice('Conta de nuvem criada: '+email+'. Se a sua caixa de e-mail pedir, confirme o endereço para liberar convites.'); await nvAposEntrar(); }
+  catch(e){ notice('Não foi possível criar a conta de nuvem: '+String(e?.message||e)); }
+ };
+ el('nuvemSair').onclick=async ()=>{ await KpixNuvem.sair(); notice('Você saiu da nuvem. Os dados deste aparelho continuam aqui; a sincronização para até entrar de novo.'); nvDesenharPainelNuvem(); };
+ el('nuvemSincronizar').onclick=()=>{ nvSincronizar('manual'); };
+ el('nuvemMigrar').onclick=()=>{ nvMigrar(); };
+ el('nuvemBaixar').onclick=()=>{ nvBaixarTudo(); };
+ el('nuvemFormConvite').onsubmit=async evento=>{
+  evento.preventDefault();
+  const f=new FormData(evento.target); const email=String(f.get('email')||'').trim().toLowerCase(); const papel=String(f.get('papel')||'financeiro');
+  try{ await KpixNuvem.convidar(email,papel); notice('Acesso preparado para '+email+'. Quando a pessoa criar a conta de nuvem com esse e-mail e entrar, o acesso é liberado.'); evento.target.reset(); }
+  catch(e){ notice('Não foi possível preparar o acesso: '+String(e?.message||e)); }
+ };
+})();
+// ------------------------- partida da nuvem -------------------------
+// Depois do login local: restaura a sessão do Firebase (se houver) e,
+// com a empresa vinculada, dispara o primeiro ciclo em segundo plano.
+async function nvBoot(){
+ if(nvBootFeito) return; nvBootFeito=true;
+ try{
+  await nvIniciarSdk();
+  nvSdk.auth.onAuthStateChanged(nvAuth,async usuario=>{
+   nvUser=usuario||null;
+   if(nvUser&&signedIn){ await nvResolverEmpresa(); const meta=nvMeta(); if(nvEmpresaId&&meta.vinculada) nvAgendarCiclo(); }
+   nvDesenharPainelNuvem();
+  });
+ }catch{ /* sem rede ou SDK indisponível: o app segue 100% local */ }
+ nvDesenharPainelNuvem();
+}
+setInterval(async ()=>{
+ if(!signedIn) return;
+ if(!nvBootFeito){ nvBoot(); return; }
+ if(nvUser&&!nvEmpresaId){ await nvResolverEmpresa(); if(nvEmpresaId&&nvMeta().vinculada) nvAgendarCiclo(); return; }
+ if(nvUser&&nvEmpresaId&&nvMeta().vinculada&&Date.now()-nvUltimoCiclo>60000) nvSincronizar('periodico');
+},5000);
+window.addEventListener('online',()=>nvSincronizar('online'));
+document.addEventListener('visibilitychange',()=>{ if(!document.hidden) nvSincronizar('visivel'); });
+// Gancho de testes (invisível na interface): expõe o motor para as
+// suítes automatizadas conferirem a sincronia entre dois aparelhos.
+window.__kpixNuvem={ sincronizar:nvSincronizar, migrar:nvMigrar, baixarTudo:nvBaixarTudo,
+ estado:()=>({usuario:nvUser?{uid:nvUser.uid,email:nvUser.email}:null,empresaId:nvEmpresaId,empresa:nvEmpresaDados,meta:nvMeta(),ultimoErro:nvUltimoErro,sincronizando:nvSincronizando,ultimaSync:nvUltimaSync?nvUltimaSync.toISOString():null,diagnostico:nvDiag()}),
+ hashEstado:()=>nvHashEstado(state) };
+
 function filteredLedgerRows(rows,direction,status) {
  return rows.filter(e=>(!direction||e.direction===direction)&&
   (status!=='pending'||e.open>0&&!e.paid&&!e.cancelled)&&
@@ -13090,7 +13730,7 @@ html[data-kpix-tema="espacial"] .kzinho-controles,html[data-kpix-tema="galaxias"
 //   posição    -> localStorage 'kpix.kzinho.posicao' (1.63.1: onde o usuário
 //                 deixou o mascote ao arrastar, em % da tela)
 (() => {
-const kzVersao = '1.63.1'; // versão exibida pelo próprio KPix Financeiro
+const kzVersao = '1.64.0'; // versão exibida pelo próprio KPix Financeiro
 const kzChaves = {ajuda:'kpix.kzinho.ajuda', voz:'kpix.kzinho.voz', animacao:'kpix.kzinho.animacao', minimizado:'kpix.kzinho.minimizado', posicao:'kpix.kzinho.posicao'};
 const kzLerPref = (chave, padrao) => { try { return localStorage.getItem(chave) || padrao; } catch { return padrao; } };
 const kzGravarPref = (chave, valor) => { try { localStorage.setItem(chave, valor); } catch {} };
