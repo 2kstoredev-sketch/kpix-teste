@@ -1,6 +1,6 @@
-const cacheName = 'kpix-iphone-local-1.64.0';
+const cacheName = 'kpix-iphone-local-1.64.1';
 const scopePath = new URL(self.registration.scope).pathname;
-const paths = [scopePath, scopePath + 'kpix.webmanifest', scopePath + 'kpix-192.png', scopePath + 'kpix-512.png', scopePath + 'kz-audios-1.js', scopePath + 'kz-audios-2.js', scopePath + 'kz-audios-3.js', scopePath + 'kz-audios-4.js'];
+const paths = [scopePath, scopePath + 'kpix.webmanifest', scopePath + 'kpix-192.png', scopePath + 'kpix-512.png', scopePath + 'kz-audios-1.js', scopePath + 'kz-audios-2.js', scopePath + 'kz-audios-3.js', scopePath + 'kz-audios-4.js', scopePath + 'kz-anim.js'];
 
 self.addEventListener('install', event => event.waitUntil((async () => {
   const cache = await caches.open(cacheName);
